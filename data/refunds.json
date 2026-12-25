@@ -1,0 +1,16 @@
+[
+    {
+        "refund_id": 1,
+        "order_id": 103,
+        "customer_id": 1,
+        "amount": 1499,
+        "status": "Refund Initiated"
+    },
+    {
+        "refund_id": 2,
+        "order_id": 105,
+        "customer_id": 1,
+        "amount": 799,
+        "status": "Refund Initiated"
+    }
+]

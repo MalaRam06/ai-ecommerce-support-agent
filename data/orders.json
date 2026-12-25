@@ -1,0 +1,42 @@
+[
+    {
+        "order_id": 101,
+        "customer_id": 1,
+        "customer_name": "Rahul",
+        "product": "Wireless Headphones",
+        "status": "Shipped",
+        "total_amount": 1999
+    },
+    {
+        "order_id": 102,
+        "customer_id": 2,
+        "customer_name": "Priya",
+        "product": "Smart Watch",
+        "status": "Cancelled",
+        "total_amount": 2999
+    },
+    {
+        "order_id": 103,
+        "customer_id": 1,
+        "customer_name": "Rahul",
+        "product": "Bluetooth Speaker",
+        "status": "Refund Initiated",
+        "total_amount": 1499
+    },
+    {
+        "order_id": 104,
+        "customer_id": 1,
+        "customer_name": "Rahul",
+        "product": "Wireless Mouse",
+        "status": "Cancelled",
+        "total_amount": 999
+    },
+    {
+        "order_id": 105,
+        "customer_id": 1,
+        "customer_name": "Rahul",
+        "product": "USB Keyboard",
+        "status": "Refund Initiated",
+        "total_amount": 799
+    }
+]
